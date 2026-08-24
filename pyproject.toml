@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruledwdl"
+version = "0.3.3"
+description = "Python port of the Web Definition Language (WDL) core component engine"
+readme = "README.md"
+authors = [
+    { name = "Pradeep Dabane", email = "pradeep@ruledweb.com" }
+]
+license = { text = "AGPL-3.0-or-later" }
+keywords = ["ruledwdl", "wdl", "web-definition-language", "renderer", "layout-engine", "html"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.20.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/ruledweb/ruledwdl"
+Repository = "https://github.com/ruledweb/ruledwdl.git"
