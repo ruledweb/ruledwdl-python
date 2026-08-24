@@ -34,5 +34,5 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ruledweb/ruledwdl"
-Repository = "https://github.com/ruledweb/ruledwdl.git"
+Homepage = "https://github.com/ruledweb/ruledwdl-python"
+Repository = "https://github.com/ruledweb/ruledwdl-python.git"
